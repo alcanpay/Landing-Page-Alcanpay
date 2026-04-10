@@ -1,1 +1,112 @@
-index.html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alcanpay</title>
+
+<!-- PIXEL FACEBOOK -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '689260033140499');
+fbq('track', 'PageView');
+</script>
+
+<style>
+body {
+margin:0;
+font-family:Arial;
+background:#0b1d3a;
+color:#fff;
+text-align:center;
+}
+
+.hero {
+padding:60px 20px;
+}
+
+h1 {
+font-size:38px;
+}
+
+.btn {
+display:inline-block;
+padding:18px 28px;
+background:#00d084;
+color:#000;
+font-weight:bold;
+border-radius:10px;
+text-decoration:none;
+margin-top:20px;
+}
+
+.section {
+padding:40px 20px;
+}
+
+.dark {
+background:#07142b;
+}
+
+.floating {
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25d366;
+color:#fff;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+<h1>RECEBA SUAS VENDAS NA HORA</h1>
+<p>Pare de esperar dias pra ter acesso ao seu dinheiro.</p>
+
+<a href="https://wa.me/5531992845575" class="btn" onclick="fbq('track','Lead')">
+FALAR NO WHATSAPP
+</a>
+</div>
+
+<div class="section">
+<h2>Você está perdendo dinheiro</h2>
+<p>Taxas altas e dinheiro preso estão travando seu crescimento.</p>
+</div>
+
+<div class="section dark">
+<h2>A solução é simples</h2>
+<p>Com a Alcanpay você recebe NA HORA e paga menos taxas.</p>
+</div>
+
+<div class="section">
+<h2>+3.000 lojistas já usam</h2>
+<p>Empreendedores que decidiram lucrar mais todos os dias.</p>
+</div>
+
+<div class="section dark">
+<h2>Últimas unidades disponíveis</h2>
+<a href="https://wa.me/5531992845575" class="btn" onclick="fbq('track','Lead')">
+GARANTIR AGORA
+</a>
+</div>
+
+<!-- BOTÃO FLUTUANTE -->
+<a href="https://wa.me/5531992845575" class="floating" onclick="fbq('track','Lead')">
+💬 WhatsApp
+</a>
+
+</body>
+</html>
